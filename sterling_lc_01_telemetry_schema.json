@@ -1,5 +1,5 @@
 {
-  "$schema": "[http://json-schema.org/draft-07/schema#](http://json-schema.org/draft-07/schema#)",
+  "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Protocol STERLING-LC-01 Clinical & Pharmacogenomic Telemetry Schema",
   "version": "1.0.0",
   "custodian": "Saiph House LLC (Open-Science Archive Deposit - CERN / Zenodo)",
