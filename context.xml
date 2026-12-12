@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project_context_override captured_at="2026-12-12T19:43:46Z" id="PROTOCOL_STERLING_LC_01_CONTEXT" parent_master="wsl_python_ecosystem_context.xml" version="1.0.0">
+  <metadata>
+    <project_name>Protocol STERLING-LC-01</project_name>
+    <custodian github_user="jameshood118" organization="Saiph House LLC">James Jerrell Hood</custodian>
+    <repository local_path="/home/jameshood118/projects/protocol-sterling-lc-01" remote="git@github.com:jameshood118/protocol-sterling-lc-01.git" />
+    <head_commit branch="main" short="304ba39">304ba39345fe9e6411ce6e3c7d0d15d0402e5da7</head_commit>
+    <governance_ref>SAFEHOOD v5.4.0 / Sterling Non-Pathologizing Hardware Taxonomy</governance_ref>
+    <current_status>PUBLISHED_AND_DOI_MINTED</current_status>
+  </metadata>
+
+  <archival_deposition_custody>
+    <repository_authority>CERN / OpenAIRE Zenodo</repository_authority>
+    <doi url="https://doi.org/10.5281/zenodo.25125821">10.5281/zenodo.25125821</doi>
+    <deposition_date>2026-12-12</deposition_date>
+    <github_zenodo_integration account="jameshood118" status="LINKED">Webhook and release-triggered DOI minting bound to jameshood118 GitHub custody.</github_zenodo_integration>
+    <provenance_attribution primary_taxonomist="Dr. Ronald M. Sterling, MD (NODE-STERLING-MD-01)">Protocol STERLING-LC-01</provenance_attribution>
+  </archival_deposition_custody>
+
+  <local_environment_contract>
+    <shell>WSL2 Ubuntu Bash</shell>
+    <python_venv manager="uv" path="/home/jameshood118/projects/protocol-sterling-lc-01/.venv" />
+    <vscode_settings path="/home/jameshood118/projects/protocol-sterling-lc-01/.vscode/settings.json" />
+    <encoding_invariant>UTF-8 (no BOM), LF line endings</encoding_invariant>
+  </local_environment_contract>
+
+  <delta_log>
+    <rule id="APPEND_ONLY">Never delete or overwrite prior entries. Append new chronological receipts below.</rule>
+    <entry commit="304ba39" date="2026-12-12" task="ZENODO_DOI_DEPOSITION_AND_WSL2_SYNC">Linked GitHub account jameshood118 to CERN/OpenAIRE Zenodo, minted permanent DOI 10.5281/zenodo.25125821 for Protocol STERLING-LC-01, and initialized local WSL2 workspace context.</entry>
+  </delta_log>
+</project_context_override>

@@ -1,0 +1,152 @@
+{
+  "$schema": "[http://json-schema.org/draft-07/schema#](http://json-schema.org/draft-07/schema#)",
+  "title": "Protocol STERLING-LC-01 Clinical & Pharmacogenomic Telemetry Schema",
+  "version": "1.0.0",
+  "custodian": "Saiph House LLC (Open-Science Archive Deposit - CERN / Zenodo)",
+  "clinical_framework_originator": "Ronald M. Sterling, MD",
+  "accessibility_standard": "WCAG 2.2 AA / Section 508",
+  "type": "object",
+  "required": [
+    "subject_id",
+    "genomic_stratification",
+    "sas_screening_10_item",
+    "characteristics_inventory_27_item",
+    "stage_1_lc_damping",
+    "stage_2_hourly_titration_log"
+  ],
+  "properties": {
+    "subject_id": {
+      "type": "string",
+      "description": "De-identified participant UUID"
+    },
+    "genomic_stratification": {
+      "type": "object",
+      "required": ["cohort_arm", "comt_rs4680", "dbh_rs1611115", "mthfr_rs1801131"],
+      "properties": {
+        "cohort_arm": {
+          "type": "string",
+          "enum": [
+            "ARM_A_VANGUARD_FAST_CLEARANCE_SAS_POS",
+            "ARM_B_WEAVER_SLOW_CLEARANCE_SAS_POS",
+            "ARM_C_LOW_RAM_BASELINE_SAS_NEG_CONTROL"
+          ]
+        },
+        "comt_rs4680": {
+          "type": "string",
+          "enum": ["GG_VAL_VAL", "AG_VAL_MET", "AA_MET_MET"]
+        },
+        "dbh_rs1611115": {
+          "type": "string",
+          "enum": ["CC_HIGH_CONVERSION", "CT_INTERMEDIATE", "TT_LOW_CONVERSION"]
+        },
+        "mthfr_rs1801131": {
+          "type": "string",
+          "enum": ["GG_REDUCED_20_30_PCT", "GT_INTERMEDIATE", "TT_BASELINE"]
+        },
+        "dat1_vntr": {
+          "type": "string"
+        },
+        "drd4_vntr": {
+          "type": "string"
+        },
+        "bioavailable_methyl_support_verified": {
+          "type": "boolean",
+          "description": "Confirms standardized L-Methylfolate (5-MTHF) and Methylcobalamin support for MTHFR variants"
+        }
+      }
+    },
+    "sas_screening_10_item": {
+      "type": "object",
+      "description": "Dr. Ronald M. Sterling 10-Item Sensory Sensitivities Inventory (0-10 scale; 5 = perceived average)",
+      "properties": {
+        "rater_type": {
+          "type": "string",
+          "enum": ["SELF_REPORT", "COLLATERAL_THIRD_PARTY_OBSERVER"]
+        },
+        "autonomic_startle_reflex": { "type": "number", "minimum": 0, "maximum": 10 },
+        "auditory_noise_chewing_sensitivity": { "type": "number", "minimum": 0, "maximum": 10 },
+        "tactile_clothing_tag_sensitivity": { "type": "number", "minimum": 0, "maximum": 10 },
+        "olfactory_gustatory_acuity": { "type": "number", "minimum": 0, "maximum": 10 },
+        "visual_photophobia_flicker_sensitivity": { "type": "number", "minimum": 0, "maximum": 10 },
+        "nocturnal_sound_fragmented_sleep": { "type": "number", "minimum": 0, "maximum": 10 },
+        "confrontation_autonomic_flushing": { "type": "number", "minimum": 0, "maximum": 10 },
+        "spatial_heights_enclosure_sensitivity": { "type": "number", "minimum": 0, "maximum": 10 },
+        "motion_mismatch_sensitivity": { "type": "number", "minimum": 0, "maximum": 10 },
+        "public_evaluation_autonomic_response": { "type": "number", "minimum": 0, "maximum": 10 }
+      }
+    },
+    "characteristics_inventory_27_item": {
+      "type": "object",
+      "description": "Paired self vs. collateral observer baseline tracking Low-RAM Serial Single-Tasking, TMC conflict auditing, and autonomic metrics",
+      "properties": {
+        "working_memory_composite_0_to_10": { "type": "number", "minimum": 0, "maximum": 10 },
+        "dual_task_time_estimation_0_to_10": { "type": "number", "minimum": 0, "maximum": 10 },
+        "sleep_onset_latency_minutes": { "type": "number", "minimum": 0 },
+        "resting_pulse_bpm": { "type": "number", "minimum": 30, "maximum": 200 },
+        "baseline_blood_pressure_mmhg": { "type": "string" }
+      }
+    },
+    "stage_1_lc_damping": {
+      "type": "object",
+      "description": "Weeks 1-2 Bedtime Central Norepinephrine Regulator vs. Placebo Run-In",
+      "properties": {
+        "randomization_arm": {
+          "type": "string",
+          "enum": ["ACTIVE_ALPHA2_AGONIST", "MATCHED_PLACEBO"]
+        },
+        "active_agent": {
+          "type": "string",
+          "enum": ["CLONIDINE_0_1MG_BEDTIME", "GUANFACINE_1MG_BEDTIME", "PLACEBO"]
+        },
+        "switched_to_guanfacine_due_to_dizziness_or_sedation": { "type": "boolean" },
+        "week_2_acoustic_startle_eyeblink_uv": { "type": "number" },
+        "week_2_electrodermal_conductance_us": { "type": "number" },
+        "week_2_actigraphy_micro_arousals_per_hour": { "type": "number" }
+      }
+    },
+    "stage_2_hourly_titration_log": {
+      "type": "array",
+      "description": "Weeks 3-6 Hour-by-Hour Single-Molecule Dopamine Enhancer Trial Matrix (N = Neutral, W = Worse, B = Better)",
+      "items": {
+        "type": "object",
+        "required": ["molecule", "dose_mg", "post_dose_window", "working_memory_upsides", "above_optimal_biomarkers"],
+        "properties": {
+          "molecule": {
+            "type": "string",
+            "enum": [
+              "METHYLPHENIDATE_IR",
+              "DEXTROAMPHETAMINE_IR",
+              "DEXMETHYLPHENIDATE_IR",
+              "MIXED_AMPHETAMINE_SALTS_IR"
+            ]
+          },
+          "dose_mg": { "type": "number" },
+          "post_dose_window": {
+            "type": "string",
+            "enum": ["1_HOUR", "2_HOURS", "3_HOURS", "GREATER_THAN_3_HOURS"]
+          },
+          "working_memory_upsides": {
+            "type": "object",
+            "properties": {
+              "sustained_focus_serial_tasking": { "type": "string", "enum": ["N", "W", "B"] },
+              "reading_retention_zero_bleed": { "type": "string", "enum": ["N", "W", "B"] },
+              "elapsed_time_awareness": { "type": "string", "enum": ["N", "W", "B"] },
+              "sleep_litmus_test_onset_quality": { "type": "string", "enum": ["N", "W", "B"] }
+            }
+          },
+          "above_optimal_biomarkers": {
+            "type": "object",
+            "description": "Any W (Worse) biomarker indicates above-optimal targeting and triggers molecule switch rather than dose escalation",
+            "properties": {
+              "over_amped_lc_spillover": { "type": "string", "enum": ["N", "W", "B"] },
+              "jaw_neck_back_muscle_guarding": { "type": "string", "enum": ["N", "W", "B"] },
+              "cardiac_acceleration_palpitations": { "type": "string", "enum": ["N", "W", "B"] },
+              "nausea_or_hot_flashes": { "type": "string", "enum": ["N", "W", "B"] },
+              "zombie_flat_reaction_freeze": { "type": "string", "enum": ["N", "W", "B"] }
+            }
+          }
+        }
+      }
+    }
+  }
+}
