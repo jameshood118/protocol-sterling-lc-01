@@ -1,0 +1,52 @@
+{
+  "title": "Protocol STERLING-LC-01: Genotype-Stratified Clinical Trial Specification",
+  "version": "1.0.1",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "description": "Genotype-Stratified, Two-Stage Randomized Controlled Trial Evaluating Locus Coeruleus Gain Damping via Central Norepinephrine Regulators Prior to Hour-by-Hour Micro-Titration of Single-Molecule Dopamine Enhancers in Adults with Low-RAM Serial Single-Tasking and Sensory Amplification Syndrome (SAS). Includes machine-readable JSON telemetry schema (sterling_lc_01_telemetry_schema.json) compliant with WCAG 2.2 Level AA and Section 508.",
+  "creators": [
+    {
+      "name": "Hood, James Jerrell",
+      "affiliation": "Saiph House LLC"
+    },
+    {
+      "name": "Sterling, Ronald M.",
+      "affiliation": "The Sterling Institute"
+    },
+    {
+      "name": "O'Neal, Christine Marie",
+      "affiliation": "Saiph House LLC Strategic Advisory"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "Sensory Amplification Syndrome",
+    "Low-RAM Serial Single-Tasking",
+    "Locus Coeruleus",
+    "Central Norepinephrine Regulators",
+    "Dopamine Enhancers",
+    "Pharmacogenomics",
+    "COMT rs4680",
+    "DBH rs1611115",
+    "MTHFR rs1801131",
+    "Micro-Titration",
+    "Clinical Trial Protocol",
+    "SAFEHOOD",
+    "Human OS"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25125821",
+      "relation": "isNewVersionOf",
+      "resource_type": "publication-workingpaper",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/jameshood118/protocol-sterling-lc-01",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Custodial Organization: Saiph House LLC. Accessibility Standard: WCAG 2.2 Level AA / Section 508 Compliant. Clinical framework originated by Ronald M. Sterling, MD; non-parametric ruin theory and cohort stratification methodology by Christine Marie O'Neal, MSTAT; protocol systems architecture and telemetry schema by James Jerrell Hood."
+}
