@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<project_context_override captured_at="2026-12-12T20:05:29Z" id="PROTOCOL_STERLING_LC_01_CONTEXT" parent_master="wsl_python_ecosystem_context.xml" version="1.0.1">
+<project_context_override captured_at="2026-12-12T20:06:20Z" id="PROTOCOL_STERLING_LC_01_CONTEXT" parent_master="wsl_python_ecosystem_context.xml" version="1.0.1">
   <metadata>
     <project_name>Protocol STERLING-LC-01</project_name>
     <custodian github_user="jameshood118" organization="Saiph House LLC">James Jerrell Hood</custodian>
@@ -26,6 +26,8 @@
     </tracked_artifacts>
     <concept_doi url="https://doi.org/10.5281/zenodo.25135256" github_repo_id="1494297149">10.5281/zenodo.25135256</concept_doi>
     <version_doi release="v1.0.1" url="https://doi.org/10.5281/zenodo.25135257">10.5281/zenodo.25135257</version_doi>
+    <concept_doi url="https://doi.org/10.5281/zenodo.25135256" github_repo_id="1494297149">10.5281/zenodo.25135256</concept_doi>
+    <version_doi release="v1.0.1" url="https://doi.org/10.5281/zenodo.25135257">10.5281/zenodo.25135257</version_doi>
   </archival_deposition_custody>
   <local_environment_contract>
     <shell>WSL2 Ubuntu Bash</shell>
@@ -35,6 +37,7 @@
   <delta_log>
     <rule id="APPEND_ONLY">Never delete or overwrite prior entries. Append new chronological receipts below.</rule>
     <entry commit="050ab37" date="2026-12-12" task="ZENODO_MANUAL_DEPOSITION_AND_GITHUB_CUSTODY_SYNC">Published manual deposition for Protocol STERLING-LC-01 v1.0.0 on CERN/OpenAIRE Zenodo (DOI 10.5281/zenodo.25125821), synced local WSL2 project folder (/home/jameshood118/projects/protocol-sterling-lc-01) with protocol_sterling_lc_01.md and sterling_lc_01_telemetry_schema.json, pushed to GitHub (jameshood118), and compiled child context.xml.</entry>
+    <entry date="2026-12-12" release="v1.0.1" task="ZENODO_WEBHOOK_DOI_VERIFIED">Verified live GitHub-Zenodo webhook release v1.0.1 for jameshood118/protocol-sterling-lc-01 (repo ID 1494297149), minting Concept DOI 10.5281/zenodo.25135256 and Version 1.0.1 DOI 10.5281/zenodo.25135257 linked to v1.0.0 DOI 10.5281/zenodo.25125821.</entry>
     <entry date="2026-12-12" release="v1.0.1" task="ZENODO_WEBHOOK_DOI_VERIFIED">Verified live GitHub-Zenodo webhook release v1.0.1 for jameshood118/protocol-sterling-lc-01 (repo ID 1494297149), minting Concept DOI 10.5281/zenodo.25135256 and Version 1.0.1 DOI 10.5281/zenodo.25135257 linked to v1.0.0 DOI 10.5281/zenodo.25125821.</entry>
   </delta_log>
 </project_context_override>
